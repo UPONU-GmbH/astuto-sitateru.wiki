@@ -1,4 +1,5 @@
 Legend:
+~~~
 * -> Security Fix
 # -> Bug Fix
 $ -> Language fix or change
